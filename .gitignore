@@ -1,0 +1,25 @@
+# Build artifacts
+**/tmp_audio/
+**/concat.txt
+**/node_modules/
+**/package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+
+# 字體（動態下載，不入庫；由 install_fonts.sh / install_all.ps1 / setup.py 自動取得）
+**/assets/fonts/
+*.otf
+*.ttc
+*.ttf
